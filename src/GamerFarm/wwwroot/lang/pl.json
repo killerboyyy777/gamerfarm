@@ -5118,6 +5118,10 @@
       "label": "Także karty foliowe",
       "tip": "Pozwala liczyć jako zbędne także karty foliowe - na przykład 2. kopię karty foliowej, której odznaka foliowa jest zrobiona. Wyłączone (domyślnie): karty foliowe zawsze zostają, bo są rzadsze i często warte więcej."
     },
+    "SpareSingleFoils": {
+      "label": "Pojedyncze folie też",
+      "tip": "Domyślnie wyłączone: z każdej folii niezrobionej jeszcze odznaki foliowej zostaje 1 egzemplarz, więc pojedyncza karta może leżeć miesiącami bez postępu - np. 1 z 10 folii Winter Sale 2026, które Steam usuwa 4 lut 2027. Włączone: pierwsza kopia też liczy się jako nadwyżka, z zachowaniem limitów 'Keep this many of each item', 'Never touch items worth more than' i 'Leave new items alone for'. Przy 'Best of gems or selling' cenna folia może zamienić się w gem-y; by ją sprzedać wybierz 'Sell only' i podnieś limit ceny powyżej jej wartości (folia 0,85 przekracza domyślne 0,25)."
+    },
     "BoosterOpenNewDays": {
       "label": "Nie otwieraj nowych pakietów przez",
       "tip": "Ile dni paczka zostaje zamknięta po przyjściu. Na przykład 7: paczka z poniedziałku otwiera się od następnego poniedziałku. 0 otwiera je od razu. Paczki, które gamer.farm zrobił sam, nie są wstrzymywane - otwiera je przy najbliższej okazji."

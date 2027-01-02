@@ -5118,6 +5118,10 @@
       "label": "También cromos brillantes",
       "tip": "Deja que los cromos brillantes también cuenten como sobrantes - por ejemplo una 2.ª copia de un brillante cuya insignia brillante está hecha. Desactivado (por defecto): los brillantes siempre se quedan, porque son más raros y a menudo valen más."
     },
+    "SpareSingleFoils": {
+      "label": "También cartas foil sueltas",
+      "tip": "Desactivado por defecto: se guarda una copia de cada carta foil de un badge foil sin hacer, aunque nunca se termine - por ejemplo 1 de 10 cartas foil de la Reventa de Invierno 2026, que Steam elimina el 4 feb 2027. Activado: la primera copia también cuenta como sobrante, siempre con los límites de 'Keep this many of each item', 'Never touch items worth more than' y 'Leave new items alone for'. Con 'Best of gems or selling' una foil valiosa puede convertirse en gemas; para venderla elige 'Sell only' y sube el límite de precio por encima de su valor (una foil de 0,85 supera el 0,25 por defecto)."
+    },
     "BoosterOpenNewDays": {
       "label": "Dejar en paz los sobres nuevos durante",
       "tip": "Días que un sobre se queda cerrado después de llegar. Por ejemplo 7: un sobre de un lunes se abre a partir del lunes siguiente. 0 los abre enseguida. Los sobres que gamer.farm creó por sí mismo no se retienen: se abren en la próxima ocasión."

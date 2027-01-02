@@ -5118,6 +5118,10 @@
       "label": "Parlak kartlar da",
       "tip": "Parlak kartların da fazla sayılmasına izin verir - örneğin parlak rozeti yapılmış bir parlak kartın 2. kopyası. Kapalı (varsayılan): parlak kartlar daha nadir ve çoğu zaman daha değerli olduğu için her zaman kalır."
     },
+    "SpareSingleFoils": {
+      "label": "Tekil foil kartlar da",
+      "tip": "Varsayılan olarak kapalı: yapılmamış foil rozetinin her foil kartından 1 kopya saklanır, rozet hiç ilerlemese de kart aylarca durabilir - ör. Steam'in 4 Şub 2027'de sileceği Winter Sale 2026 foil'lerinden 1/10. Açık: ilk kopya da fazla sayılır; 'Keep this many of each item', 'Never touch items worth more than' ve 'Leave new items alone for' sınırları geçerli kalır. 'Best of gems or selling' ile değerli bir foil gem'e dönüşebilir; satmak için 'Sell only' seçip fiyat sınırını kartın değerinin üstüne çıkarın (0,85 EUR'luk foil varsayılan 0,25'i aşar)."
+    },
     "BoosterOpenNewDays": {
       "label": "Yeni paketlere şu kadar dokunma",
       "tip": "Bir paketin geldikten sonra kapalı kaldığı gün sayısı. Örneğin 7: pazartesi gelen bir paket bir sonraki pazartesiden itibaren açılır. 0 onları hemen açar. gamer.farm'ın kendi yaptığı paketler bekletilmez - ilk fırsatta açılır."

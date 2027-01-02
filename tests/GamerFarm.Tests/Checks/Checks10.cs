@@ -304,11 +304,12 @@ internal static async Task Block162Async() {
 		List<DateTime> at;
 		lock (sent) at = [.. sent.Select(static s => s.At)];
 		List<double> intervals = [.. at.Zip(at.Skip(1)).Select(static p => (p.Second - p.First).TotalSeconds)];
+		// Timers on a busy Windows box can wake a few milliseconds early (73ms seen against a 75ms floor for a 100ms gap).
 		Check("market rate: 10 items, each refused one way and answered the other - 20 requests, each one at least three quarters of a gap after the last",
-			paced && (at.Count == 20) && intervals.All(static i => i >= (Gap * 0.75) - 0.002) && (GamerFarm.PriceBook.PausedUntil == null),
+			paced && (at.Count == 20) && intervals.All(static i => i >= (Gap * 0.75) - 0.01) && (GamerFarm.PriceBook.PausedUntil == null),
 			$"{at.Count} requests, {Ways()}, shortest {intervals.DefaultIfEmpty().Min() * 1000:0}ms");
 		Check("market rate: the 19 gaps between them took at least 18.75 gaps' time - on average never more than one request per gap",
-			intervals.Sum() >= (Gap * 18.75) - 0.04, $"{intervals.Sum():0.000}s");
+			intervals.Sum() >= (Gap * 18.75) - 0.05, $"{intervals.Sum():0.000}s");
 
 		// 7. Both ways ask with an Accept header - and say different things.
 		var mA = GamerFarm.Core.Browser.Market(TimeSpan.FromSeconds(5));

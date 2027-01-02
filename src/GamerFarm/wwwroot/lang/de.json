@@ -5118,6 +5118,10 @@
       "label": "Auch Folienkarten",
       "tip": "Lässt auch Folienkarten als übrig zählen - zum Beispiel eine 2. Kopie einer Folienkarte, deren Folien-Abzeichen hergestellt ist. Aus (Standard): Folienkarten bleiben immer, weil sie seltener und oft mehr wert sind."
     },
+    "SpareSingleFoils": {
+      "label": "Einzelne Foil-Karten auch",
+      "tip": "Standardmäßig aus: von jeder Foil-Karte eines noch nicht gemachten Foil-Abzeichens bleibt eine Kopie liegen, auch wenn das Abzeichen nie fertig wird - zum Beispiel 1 von 10 Winter-Sale-2026-Foil-Karten, die Steam am 4. Feb. 2027 löscht. An: auch die erste Kopie zählt als überzählig, weiterhin begrenzt durch 'Keep this many of each item', 'Never touch items worth more than' und 'Leave new items alone for'. Bei 'Best of gems or selling' kann eine wertvolle Foil auch zu Gems werden - für Verkauf 'Sell only' wählen und den Preisgrenzwert über ihren Wert setzen (eine 0,85-EUR-Foil liegt über dem Standard 0,25)."
+    },
     "BoosterOpenNewDays": {
       "label": "Neue Packungen in Ruhe lassen für",
       "tip": "Tage, die ein Pack nach seiner Ankunft zu bleibt. Zum Beispiel 7: ein Pack von einem Montag wird ab dem nächsten Montag geöffnet. 0 öffnet sie sofort. Packs, die gamer.farm selbst erstellt hat, werden nicht zurückgehalten - sie werden bei der nächsten Gelegenheit geöffnet."

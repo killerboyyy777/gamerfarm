@@ -89,6 +89,7 @@ public sealed record SpareRules {
 	public bool Emoticons { get; init; } = true;
 	public int KeepEmoticons { get; init; } = 1;
 	public bool Foils { get; init; }
+	public bool SingleFoils { get; init; }
 	public int MaxPriceCents { get; init; } = 25;
 	public int NewDays { get; init; } = 7;
 	public IReadOnlyCollection<string> KeepNames { get; init; } = [];
@@ -127,6 +128,7 @@ public sealed record SpareRules {
 		Emoticons = c.SpareEmoticons,
 		KeepEmoticons = Math.Clamp(c.SpareKeepCopies, 0, 10),
 		Foils = c.SpareFoils,
+		SingleFoils = c.SpareSingleFoils,
 		MaxPriceCents = Math.Clamp(Cents(Math.Clamp(c.SpareMaxPrice, 0f, 1_000_000f)), 1, 100_000_000),   // the wallet's own currency: yen, won and rupiah need big numbers
 		NewDays = Math.Clamp(c.SpareNewDays, 0, 30),
 		KeepNames = Spare.Names(c.SpareKeepItems),
@@ -465,7 +467,9 @@ public static partial class Spare {
 					return (int.MaxValue, done ? new Said("cards from finished badges are switched off") : new Said("extra card copies are switched off"));
 				}
 
-				return (done ? r.KeepCopies : Math.Max(r.KeepCopies, 1), null);
+				// By default one of each foil design is kept toward a foil badge not made yet - a lone foil would
+				// otherwise sit for months with no progress. "Single foil cards too" opts out of that forced copy.
+				return (done || r.SingleFoils ? r.KeepCopies : Math.Max(r.KeepCopies, 1), null);
 			}
 
 			case SpareKind.Background:

@@ -1261,6 +1261,9 @@ await DiskWriteChecks.RunAsync(Check);
 // ── expiring seasonal cards in "cards worth more sold than kept" (see ExpiryDearChecks) ────────────────────────────────
 await ExpiryDearChecks.RunAsync(Check);
 
+// ── single foil cards from unstarted foil badges (see SingleFoilChecks) ───────────────────────────────────────────────
+await SingleFoilChecks.RunAsync(Check);
+
 List<string> leftInTemp = await TestTemp.EndAsync();
 Check("temp: every check deletes the temp folders and files it made", leftInTemp.Count == 0, string.Join(", ", leftInTemp));
 Console.WriteLine($"settings: {GamerFarm.Config.Settings.Global.Count} global ({GamerFarm.Config.Settings.Global.Count(d => !d.Advanced && !d.Hidden)} basic, {GamerFarm.Config.Settings.Global.Count(d => d.Hidden)} hidden), "

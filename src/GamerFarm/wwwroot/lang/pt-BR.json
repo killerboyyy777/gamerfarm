@@ -5118,6 +5118,10 @@
       "label": "Cartas brilhantes também",
       "tip": "Deixa as cartas brilhantes contarem como sobrando também - por exemplo, uma 2ª cópia de uma brilhante cuja insígnia brilhante já foi feita. Desligado (o padrão): as brilhantes sempre ficam, já que são mais raras e muitas vezes valem mais."
     },
+    "SpareSingleFoils": {
+      "label": "Cartas foil avulsas também",
+      "tip": "Desligado por padrão: uma cópia de cada carta foil de um badge foil não feito fica guardada, mesmo que o badge nunca avance - por exemplo 1 de 10 foils da Venda de Inverno 2026, que a Steam apaga em 4 fev 2027. Ligado: a primeira cópia também conta como sobra, ainda sujeita a 'Keep this many of each item', 'Never touch items worth more than' e 'Leave new items alone for'. Com 'Best of gems or selling', um foil valioso pode virar gemas; para vender, escolha 'Sell only' e aumente o limite de preço acima do valor dele (um foil de 0,85 passa do padrão 0,25)."
+    },
     "BoosterOpenNewDays": {
       "label": "Deixar pacotes novos em paz por",
       "tip": "Dias que um pacote fica fechado depois de chegar. Por exemplo 7: um pacote de uma segunda-feira abre a partir da segunda seguinte. 0 abre na hora. Pacotes que o próprio gamer.farm criou não ficam esperando - são abertos na próxima chance."

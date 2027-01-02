@@ -1075,6 +1075,9 @@ public sealed class BotConfig {
 	public int? SpareKeepEmoticons { get; set; }
 	public bool SpareFoils { get; set; }
 
+	/// <summary>Off by default: let the first foil card of an unfinished foil badge count as spare too (see Spare.Keeping).</summary>
+	public bool SpareSingleFoils { get; set; }
+
 	/// <summary>Never touch items worth more than this, in the account's own currency.</summary>
 	public float SpareMaxPrice { get; set; } = 0.25f;
 	public int SpareNewDays { get; set; } = 7;

@@ -5118,6 +5118,10 @@
       "label": "闪亮卡也算",
       "tip": "让闪亮卡也可以算作多余 - 例如闪亮徽章已合成的闪亮卡的第 2 份。关闭（默认）：闪亮卡总是保留，因为它们更稀有，通常也更值钱。"
     },
+    "SpareSingleFoils": {
+      "label": "单张闪卡也计入",
+      "tip": "默认关闭：未制作的闪卡徽章每种闪卡都会保留 1 张，即使徽章毫无进展也会放上几个月，例如 Steam 将于 2027 年 2 月 4 日删除的 Winter Sale 2026 闪卡 1/10 张。开启后第一张也算多余，仍受 'Keep this many of each item'、'Never touch items worth more than' 和 'Leave new items alone for' 限制。在 'Best of gems or selling' 下高价闪卡可能变成宝石；若想出售请选择 'Sell only' 并把价格上限提高到高于其价值（0.85 欧元的闪卡超过默认 0.25）。"
+    },
     "BoosterOpenNewDays": {
       "label": "新卡包先不开",
       "tip": "补充包到手后保持不开的天数。例如 7：周一到的补充包从下周一起才打开。0 表示立刻打开。gamer.farm 自己制作的补充包不受此限制——会在下一次机会时打开。"

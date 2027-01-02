@@ -103,7 +103,7 @@ public static class SettingsCopy {
 		nameof(BotConfig.CraftBadges), nameof(BotConfig.CraftFoilBadges), nameof(BotConfig.SellPerRun),
 		// Spare
 		nameof(BotConfig.SpareAction), nameof(BotConfig.SpareKeepGems), nameof(BotConfig.SpareMaxedBadgeCards), nameof(BotConfig.SpareExtraCards),
-		nameof(BotConfig.SpareKeepCopies), nameof(BotConfig.SpareFoils), nameof(BotConfig.SpareBackgrounds),
+		nameof(BotConfig.SpareKeepCopies), nameof(BotConfig.SpareFoils), nameof(BotConfig.SpareSingleFoils), nameof(BotConfig.SpareBackgrounds),
 		nameof(BotConfig.SpareEmoticons), nameof(BotConfig.SpareNewDays), nameof(BotConfig.SpareKeepItems),
 		nameof(BotConfig.SpareKeepGames), nameof(BotConfig.SpareGemMarginPct), nameof(BotConfig.SparePerRun), nameof(BotConfig.SpareDailyItems),
 		nameof(BotConfig.SpareRunHours), nameof(BotConfig.SpareGapSeconds), nameof(BotConfig.SparePriceMaxAgeHours), nameof(BotConfig.SpareSellPrice),

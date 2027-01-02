@@ -725,7 +725,13 @@ every one written in the log with its reason. Only Steam's own items (cards, bac
 items or CS2 skins.
 
 **What's spare:** cards of a badge already at level 5 (or a foil badge already made), card copies beyond what the
-badge still needs (at level 2 it keeps 3 of each), and second copies of backgrounds and emoticons.
+badge still needs (at level 2 it keeps 3 of each), and second copies of backgrounds and emoticons. With *Foil cards
+too* on, one copy of each foil design is still kept for a foil badge not made yet, so a lone foil sits there even if
+that badge never progresses - for example 1 of 10 Winter Sale 2026 foil cards, which Steam deletes on 4 Feb 2027.
+*Single foil cards too* (advanced, off by default) lets that first foil count as spare too, still subject to *Keep
+this many of each item*, the price limit and the new-item wait. With *Best of gems or selling*, a valuable foil can
+be turned into gems rather than sold; choose *Sell only* to sell it, and raise *Never touch items worth more than*
+above its price.
 
 **Never touched, whatever the settings:**
 
@@ -742,7 +748,8 @@ badge still needs (at level 2 it keeps 3 of each), and second copies of backgrou
 - anything with no known price, or a price older than 24 hours - it waits for a fresh one;
 - anything with no sale in the last day, or nobody selling it - there's no real price to go by;
 - anything on the market or in a trade offer;
-- the last copy of anything, unless you set *Keep this many* to 0. A card a badge still needs is kept even then.
+- the last copy of anything, unless you set *Keep this many* to 0. A card a badge still needs is kept even then - except
+  a lone foil from an unstarted foil badge when *Single foil cards too* is on.
 
 On top of that it stops for the day after 10 items or 1.00 worth of items, whichever comes first.
 
@@ -919,6 +926,7 @@ the log says once: turn it on in Settings to see what it would do.
 | Cards from finished badges / Extra card copies | Which cards count as spare | on / on |
 | Keep this many of each card | 0 keeps none, so the last copy can go too; cards a badge still needs are always kept | 1 |
 | Foil cards too | Lets foils count as spare | off |
+| Single foil cards too | Also lets the first foil of an unstarted foil badge count as spare (advanced, with *Foil cards too* on) | off |
 | Duplicate backgrounds / emoticons, and how many of each to keep | 0 keeps none | on, keep 1 |
 | Never touch items worth more than | In this account's own Steam wallet currency, e.g. 0.25 for dollars or euros - the same value in your own currency, e.g. 40 for yen. Worth is the higher of the cheapest listing and the last day's median | 0.25 |
 | Leave new items alone for (days) | 0 to 30 | 7 |

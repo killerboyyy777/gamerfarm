@@ -5118,6 +5118,10 @@
       "label": "foil 카드도",
       "tip": "foil 카드도 남는 것으로 칠 수 있게 합니다 - 예: foil 배지를 만든 foil 카드의 2번째 사본. 꺼짐(기본값): foil 카드는 더 드물고 보통 더 비싸서 항상 남깁니다."
     },
+    "SpareSingleFoils": {
+      "label": "낱장 포일 카드도",
+      "tip": "기본적으로 꺼짐: 아직 만들지 않은 포일 배지의 포일 카드는 디자인당 1장씩 항상 남아, 배지가 전혀 진행되지 않아 몇 달씩 방치될 수 있습니다(예: 2027년 2월 4일 Steam이 삭제하는 Winter Sale 2026 포일 1/10장). 켜면 첫 장도 여분으로 계산되며 'Keep this many of each item', 'Never touch items worth more than', 'Leave new items alone for' 제한은 그대로 적용됩니다. 'Best of gems or selling'에서는 값비싼 포일이 젬으로 바뀔 수 있으니 판매하려면 'Sell only'를 고르고 가격 상한을 카드 가액보다 올리세요(0.85 EUR 포일은 기본 0.25를 넘습니다)."
+    },
     "BoosterOpenNewDays": {
       "label": "새 팩을 열지 않는 기간",
       "tip": "팩이 들어온 뒤 열지 않는 일수입니다. 예: 7이면 월요일에 받은 팩은 다음 월요일부터 엽니다. 0이면 바로 엽니다. gamer.farm이 직접 만든 팩은 기다리지 않고 다음 기회에 엽니다."

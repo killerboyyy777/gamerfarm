@@ -5118,6 +5118,10 @@
       "label": "Les cartes brillantes aussi",
       "tip": "Permet aux cartes brillantes de compter aussi comme en trop - par exemple une 2e copie d'une carte brillante dont le badge brillant est fabriqué. Désactivé (par défaut) : les cartes brillantes restent toujours, car elles sont plus rares et valent souvent plus."
     },
+    "SpareSingleFoils": {
+      "label": "Cartes foil uniques aussi",
+      "tip": "Désactivé par défaut : une copie de chaque carte foil d'un badge foil pas encore fait reste, même si le badge n'avance jamais - par exemple 1 sur 10 cartes foil des Soldes d'hiver 2026, supprimées par Steam le 4 févr. 2027. Activé : la première copie compte aussi comme surnuméraire, sous réserve de « Keep this many of each item », « Never touch items worth more than » et « Leave new items alone for ». Avec « Best of gems or selling », une foil de valeur peut devenir des gemmes ; choisissez « Sell only » pour la vendre et relevez la limite de prix au-dessus de sa valeur (une foil à 0,85 dépasse le 0,25 par défaut)."
+    },
     "BoosterOpenNewDays": {
       "label": "Laisser les nouveaux paquets tranquilles pendant",
       "tip": "Jours pendant lesquels un booster reste fermé après son arrivée. Par exemple 7 : un booster arrivé un lundi s'ouvre à partir du lundi suivant. 0 les ouvre tout de suite. Les boosters que gamer.farm a créés lui-même ne sont pas retenus : ils sont ouverts à la prochaine occasion."
